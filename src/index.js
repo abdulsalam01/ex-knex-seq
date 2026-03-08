@@ -3,6 +3,9 @@ const app = express()
 const port = 3010
 const postRouter = require('./routes/post.router');
 
+// biar bisa nerima body
+app.use(express.json());
+
 // endpoint alamatnya di /, method nya get.
 app.get('/sapaan', (req, res) => { // request itu input, response output
   res.send('hello, world')
